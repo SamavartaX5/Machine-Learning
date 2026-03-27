@@ -1,0 +1,119 @@
+1. What is Statistics?
+
+Statistics is the study of collecting, organizing, analyzing, and interpreting data.
+
+2. Types of Statistics
+
+Descriptive Statistics → summarizes data (mean, median, variance)
+Inferential Statistics → uses sample data to make conclusions about population
+
+3. Population vs Sample
+
+Population = entire data (N)
+Sample = subset of population (n)
+
+4. Measures of Central Tendency
+
+Mean = sum of values / n
+Median = middle value after sorting
+Mode = most frequent value
+
+5. Measures of Dispersion
+
+Population Variance = sum of (xi − mean)^2 / N
+Sample Variance = sum of (xi − sample_mean)^2 / (n − 1)
+
+Reason for (n − 1): gives better estimate (Bessel’s correction)
+
+Standard Deviation = square root of variance
+
+6. Types of Variables
+
+Quantitative (numeric)
+
+Discrete → countable (1, 2, 3)
+Continuous → measurable (height, weight)
+
+Qualitative (categorical)
+
+Non-numeric (gender, color, type)
+7. Histogram
+
+A graph showing frequency distribution of data
+X-axis → value ranges (bins)
+Y-axis → frequency
+
+8. Percentiles
+
+A percentile is a value below which P% of data lies
+
+Position = (P/100) × (n + 1)
+
+Example: 50th percentile = median
+
+9. Quartiles
+
+Q1 → 25%
+Q2 → 50% (median)
+Q3 → 75%
+
+10. Interquartile Range (IQR)
+
+IQR = Q3 − Q1
+Represents spread of middle 50%
+
+11. Outliers
+
+Lower Fence = Q1 − 1.5 × IQR
+Upper Fence = Q3 + 1.5 × IQR
+
+Values outside this range = outliers
+
+12. Five Number Summary
+
+Minimum, Q1, Median, Q3, Maximum
+
+13. Covariance
+
+Cov(X, Y) = sum((xi − x_mean)(yi − y_mean)) / (n − 1)
+
+Interpretation:
+Positive → move together
+Negative → move opposite
+Zero → no relation
+
+14. Correlation
+
+Correlation = Cov(X, Y) / (std_dev_X × std_dev_Y)
+
+Range: -1 to 1
+
+1 → perfect positive
+-1 → perfect negative
+0 → no relation
+
+Limitation: only captures linear relationships
+
+15. Types of Correlation
+
+Pearson → linear relationship
+Spearman → rank-based, handles non-linear (monotonic)
+
+16. Key Insight
+
+Sample statistics approximate population values
+Sample variance uses (n − 1) for accuracy
+
+17. Quick Example
+
+Data: 1,2,2,3,3,4,5,5,6,6,7,8,8,9
+
+Median = 5
+Q1 ≈ 3
+Q3 ≈ 7
+IQR = 4
+
+Lower Fence = -3
+Upper Fence = 13
+
+Any value outside this → outlier (e.g., 27)
